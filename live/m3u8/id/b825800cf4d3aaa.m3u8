@@ -2,8 +2,8 @@
 #EXT-X-VERSION:3
 #EXT-X-INDEPENDENT-SEGMENTS
 #EXT-X-STREAM-INF:BANDWIDTH=1492000,AVERAGE-BANDWIDTH=1492000,CODECS="avc1.64001f,mp4a.40.2",RESOLUTION=1280x720,FRAME-RATE=30.000
-https://hgmtv.com:2020/hls/garudatvlivestreaming/720p.m3u8
+https://tvstreamcast.com/garudatv.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=1128000,AVERAGE-BANDWIDTH=1128000,CODECS="avc1.64001e,mp4a.40.2",RESOLUTION=854x480,FRAME-RATE=30.000
-https://hgmtv.com:2020/hls/garudatvlivestreaming/480p.m3u8
+https://tvstreamcast.com/garudatv.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=628000,AVERAGE-BANDWIDTH=628000,CODECS="avc1.64001e,mp4a.40.2",RESOLUTION=640x360,FRAME-RATE=30.000
-https://hgmtv.com:2020/hls/garudatvlivestreaming/480p.m3u8
+https://tvstreamcast.com/garudatv.m3u8
