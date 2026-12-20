@@ -2,7 +2,6 @@
 #EXT-X-VERSION:3
 #EXT-X-INDEPENDENT-SEGMENTS
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1492000,RESOLUTION=1280x720,FRAME-RATE=30.000
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/30.m3u8?app_type=web&userid=lite&chname=sctv
+https://op-group1-densxvisionhd-1.dens.tv/h/h0217/02.m3u8?app_type=web&userid=lite&chname=SCTV
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1128000,RESOLUTION=640x360,FRAME-RATE=30.000
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/30.m3u8?app_type=web&userid=lite&chname=sctv
-
+https://op-group1-densxvisionhd-1.dens.tv/h/h0217/01.m3u8?app_type=web&userid=lite&chname=SCTV
