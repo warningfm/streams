@@ -3,5 +3,5 @@
 https://dsgtq5sngxkde.cloudfront.net/dreamworks/256.m3u8
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1189693,FRAME-RATE=30.000,RESOLUTION=854x480
 https://dsgtq5sngxkde.cloudfront.net/dreamworks/512.m3u8
-#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1492000,FRAME-RATE=30.000,RESOLUTION=960x540
-https://dsgtq5sngxkde.cloudfront.net/dreamworks/512.m3u8
+#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1492000,FRAME-RATE=30.000,RESOLUTION=1280x720
+https://dsgtq5sngxkde.cloudfront.net/dreamworks/1024.m3u8
